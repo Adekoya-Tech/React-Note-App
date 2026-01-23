@@ -2,7 +2,10 @@ import Main from "./components/Main";
 import SideBar from "./components/SideBar";
 import "./App.css";
 import { useEffect, useState } from "react";
-import uuid from "react-uuid";
+import { v4 as uuidv4 } from "uuid";
+
+
+
 
 export const App = () => {
 
@@ -14,7 +17,7 @@ export const App = () => {
 
   const onAddNote = () => {
     const newNote = {
-      id: uuid(),
+      id: uuidv4(),
       title: "Untitle Note",
       content: "",
       lastModified: Date.now(),

@@ -22,7 +22,7 @@ const SideBar = ({
                 <strong>{note.title}</strong>
                 <button onClick={() => onDeleteNote(note.id)}>Delete</button>
               </div>
-              <p>{note.content && note.content.substr(0, 100) + "..."}</p>
+              <p>{note.content && note.content.substr(0, 10) + "..."}</p>
               <small className="note-meta">
                 Last modified{" "}
                 {new Date(note.lastModified).toLocaleDateString("en-GB", {
